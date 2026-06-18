@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 15 Pro",
+      "price": 999,
+      "views": 100,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569"
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy S24",
+      "price": 899,
+      "views": 200,
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf"
+    },
+    {
+      "id": "3",
+      "title": "MacBook Air M3",
+      "price": 1299,
+      "views": 150,
+      "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8"
+    },
+    {
+      "id": "4",
+      "title": "Sony WH-1000XM5",
+      "price": 399,
+      "views": 75,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Mahmudul Hasan Arif",
+      "email": "arif@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "password123"
+    },
+    {
+      "username": "mahmudulhasanarif14",
+      "password": "123456",
+      "email": "aa6845355@gmail.com",
+      "id": "_XySH6P5Phc"
+    },
+    {
+      "username": "mahmudulhasanarif14",
+      "password": "123345",
+      "email": "aa6845355@gmail.com",
+      "id": "OEa5jQtcQgc"
+    },
+    {
+      "username": "hasan_annotator",
+      "password": "fdafafdaf",
+      "email": "aa6845355@gmail.com",
+      "id": "wxadah3Iluc"
+    },
+    {
+      "username": "mahmudulhasanarif14",
+      "password": "123456",
+      "id": "7U4YKA9xxfQ"
+    },
+    {
+      "username": "mahmudulhasanarif14",
+      "password": "aaaaaa",
+      "email": "aa6845355@gmail.com",
+      "id": "7C92AuCdRdI"
+    },
+    {
+      "username": "mahmudulhasanarif14",
+      "password": "aaaaaa",
+      "email": "aa6845355@gmail.com",
+      "id": "GBPFcspcDH8"
+    },
+    {
+      "username": "hasan_annotator",
+      "password": "dddddd",
+      "email": "aa6845355@gmail.com",
+      "id": "1B5vyrQbG5k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
