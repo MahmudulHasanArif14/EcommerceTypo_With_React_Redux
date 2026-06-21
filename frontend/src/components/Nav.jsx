@@ -1,8 +1,12 @@
 import React, { useState } from "react";
+
 import { FaMoon, FaSun, FaShoppingCart, FaUserCircle } from "react-icons/fa";
 
+import { LuShoppingBag } from "react-icons/lu";
+
 import { NavLink, useNavigate } from "react-router-dom";
-import Login from "../pages/Login"
+import Login from "../pages/Login";
+
 const Nav = () => {
   const [darkMode, setDarkMode] = useState(false);
 
@@ -16,21 +20,25 @@ const Nav = () => {
 
   const navigate = useNavigate();
 
-
-  const handleNavigate=()=>{
-      navigate("/Login");
-  }
+  const handleNavigate = () => {
+    navigate("/Login");
+  };
 
   return (
     <nav
-      className={`shadow-md ${
+      className={`shadow-md h-18 ${
         darkMode ? "bg-gray-900 text-white" : "bg-white text-gray-800"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
-        <div className="text-2xl font-bold text-blue-600 cursor-pointer">
-          <NavLink to="/"> ShopHub</NavLink>
+        <div
+          className={`text-2xl font-bold ${darkMode ? "text-white" : "text-blue-600"} cursor-pointer`}
+        >
+          <NavLink to="/" className="flex items-center gap-2">
+            <LuShoppingBag />
+            ShopHub
+          </NavLink>
         </div>
         {/* Nav Links */}
 
@@ -54,7 +62,7 @@ const Nav = () => {
                 : "hover:text-blue-500 transition duration-300"
             }
           >
-            Products
+            Shop
           </NavLink>
 
           <NavLink
@@ -65,7 +73,7 @@ const Nav = () => {
                 : "hover:text-blue-500 transition duration-300"
             }
           >
-            About
+            Categories
           </NavLink>
 
           <NavLink
@@ -78,8 +86,7 @@ const Nav = () => {
               }`
             }
           >
-            <FaShoppingCart />
-            Cart
+            Deals
           </NavLink>
         </ul>
         {/* Right Section */}
@@ -90,6 +97,10 @@ const Nav = () => {
             className="text-xl p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition"
           >
             {darkMode ? <FaSun /> : <FaMoon />}
+          </button>
+
+          <button className="text-xl p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+            <FaShoppingCart />
           </button>
 
           {/* Login or Avatar */}

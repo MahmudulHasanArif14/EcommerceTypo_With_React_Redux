@@ -57,7 +57,7 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-linear-to-r from-blue-100 to-indigo-100 px-4">
+    <div className=" flex items-center justify-center bg-linear-to-r from-blue-100 to-indigo-100 px-4 h-[calc(100vh-4.5rem)]">
       <div className="w-full max-w-md bg-white rounded-3xl shadow-2xl p-8">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-2">
           {isLogin ? "Welcome Back" : "Create Account"}
